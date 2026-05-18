@@ -1,0 +1,24 @@
+<html>
+	<head>
+		<title>	Age Task Logical</title>
+	</head>
+	
+	<body>
+	
+		<input type="text" id="number_1">
+		<button type="button" onclick="clickme()"> CLICK TO VOTE </button>
+		
+		
+		<script>
+			function clickme(){
+				var num1 = Number(document.getElementById('number_1').value);
+			
+				var result = (num1 >= 18);
+				console.log(result);
+				
+				
+			}
+		</script>
+		
+	</body>
+</html>
